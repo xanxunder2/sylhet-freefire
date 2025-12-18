@@ -592,9 +592,9 @@ async def MaiiiinE():
     global loop, key, iv, region, BOT_UID
 
     # BOT LOGIN UID
-    BOT_UID = int('4299920683')  # <-- FIXED BOT UID
+    BOT_UID = int('4348089272')  # <-- FIXED BOT UID
 
-    Uid, Pw = '4307408972', '775B9E551BCD10CBFDA279AC57683DBA8B2EBCC5093DDAA6491322F73623E736'
+    Uid, Pw = '4348089272', '2B488CA9A4BCC23FF5D85E2E2EE602011103B99BED0AC273079DFBF949E620A2'
 
     open_id, access_token = await GeNeRaTeAccEss(Uid, Pw)
     if not open_id or not access_token:
